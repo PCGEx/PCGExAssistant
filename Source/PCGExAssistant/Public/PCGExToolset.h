@@ -86,7 +86,7 @@ public:
 	 * toolset matches the installed plugin versions.
 	 * @return JSON array of { name, friendlyName, version, enabled }.
 	 */
-	UFUNCTION(meta = (AICallable), Category = "PCGEx|Introspection")
+	UFUNCTION(meta = (AICallable, MonolithAction = "get_installed_plugins"), Category = "PCGEx|Introspection")
 	static FString GetInstalledPCGExPlugins();
 
 	/**
